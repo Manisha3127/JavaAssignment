@@ -39,13 +39,13 @@ public class Question15NoClassifier {
                     break;
             }
         } if(n>0) {
-            positive= +1 ;
+            positive++ ;
         }
         else if(n<0) {
-            negative= +1 ;
+            negative++ ;
         }
         else if(n==0) {
-            zero= +1 ;
+            zero++ ;
         }
         System.out.println("Positive no."+positive);
         System.out.println("Negative no."+negative);
